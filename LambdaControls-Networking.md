@@ -2,7 +2,7 @@ Yes, this mod has some networking.
 
 ## Why?
 
-Well, it all started with the feature `front_block_placing` ([#8](https://github.com/LambdAurora/LambdaControls/issues/8)), the problem with this feature is it can be considered cheating on some servers (and honestly shouldn't and I would love to see that feature in Vanilla).
+Well, it all started with the feature `front_block_placement` ([#8](https://github.com/LambdAurora/LambdaControls/issues/8)), the problem with this feature is it can be considered cheating on some servers (and honestly shouldn't and I would love to see that feature in Vanilla).
 
 The goal was simple: let servers disable the feature (and not ban everyone for no reasons).
 
