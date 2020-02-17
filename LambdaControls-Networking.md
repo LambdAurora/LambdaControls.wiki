@@ -51,7 +51,7 @@ This packet is empty. The client is expected to answer.
 
 ## `lambdacontrols:feature`
 
-Sent by the server and tell the client if a feature is allowed or not.
+Sent by the server and tell the client if a [feature](https://github.com/LambdAurora/LambdaControls/wiki/LambdaControls-Features#special-features) is allowed or not.
 Should be sent by the server when the player connects or the configuration changes.
 
 |  Type  | Size |  Description                         |
