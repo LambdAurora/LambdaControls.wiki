@@ -32,5 +32,6 @@ From now, there is only two *special features*:
 |:---------------------:|:------------|:--------------:|:--------------:|
 | `fast_block_placing`  | While flying, allow the player to fast place blocks while moving. May be useful when building. | Enabled | Allowed |
 | `front_block_placing` | Allow the player to place blocks in front of them to make a bridge like in Bedrock Edition. | Disabled | Allowed |
+| `vertical_reacharound` | Allow the player to place blocks below the block their are standing on by looking at a specific direction. (cf Quark mod) | Disabled | Allowed |
 
 The server is given the possibility to disallow those *special features* as some can be considered as cheating in some cases.
