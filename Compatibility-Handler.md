@@ -43,3 +43,8 @@ Return value: `null` if untouched, else a translation key.
 Fired when the mod attempts to go back in a menu.
 
 Return value: true if successful, else false.
+
+## Registering
+
+To register your compatibility handler just do `LambdaControlsCompat#registerCompatHandler`.
+Might use the ModMenu's way in the future.
