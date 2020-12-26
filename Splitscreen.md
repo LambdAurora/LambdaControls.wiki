@@ -16,8 +16,9 @@ This means that 2 Minecraft clients can be used at the same time without having 
 3. Choose the correct controller in the list.
 4. Enable unfocused input.
 5. Enable virtual mouse.
-6. Configure everything else as you like.
-7. Test.
+6. In-game press `F3` + `P` to disable pause on lost focus.
+7. Configure everything else as you like.
+8. Test.
 
 ### Second client
 
@@ -28,6 +29,7 @@ This means that 2 Minecraft clients can be used at the same time without having 
      - Choose another controller in the list, **it must not be the same one as the first client**!
      - (Optional) Enable unfocused input.
      - (Optional) Enable virtual mouse.
+     - (Option recommended) In-game press `F3` + `P` to disable pause on lost focus.
      - Configure everything else as you like.
  
 ### After
