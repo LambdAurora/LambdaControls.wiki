@@ -54,6 +54,12 @@ This packet is empty. The client is expected to answer.
 Sent by the server and tell the client if a [feature](https://github.com/LambdAurora/LambdaControls/wiki/LambdaControls-Features#special-features) is allowed or not.
 Should be sent by the server when the player connects or the configuration changes.
 
+|  Type     | Size |  Description        |
+|:----------|:-----|:--------------------|
+| VarInt    |      | Number of features. |
+| Feature[] |      | The features.       |
+
+Feature object:
 |  Type  | Size |  Description                         |
 |:-------|:-----|:-------------------------------------|
 | String | 64   | Feature name.                        |
